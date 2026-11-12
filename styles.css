@@ -138,7 +138,7 @@ p {
   color: var(--muted);
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   margin-bottom: 0.8rem;
 }
 
@@ -496,12 +496,10 @@ p {
   font-size: 1.1rem;
 }
 .project__body > .muted {
-  display: -webkit-box;
-  overflow: hidden;
+  display: block;
+  overflow: visible;
   font-size: 0.86rem;
   line-height: 1.55;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 4;
 }
 .project__eyebrow {
   color: var(--accent-2);
@@ -729,9 +727,6 @@ textarea:focus {
 @media (max-width: 640px) {
   .grid--projects {
     grid-template-columns: 1fr;
-  }
-  .project__body > .muted {
-    -webkit-line-clamp: 5;
   }
   .skills-groups {
     grid-template-columns: 1fr;
